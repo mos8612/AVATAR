@@ -41,7 +41,7 @@
 - 연결이 완료되면 휴머노이드 얼굴에 장착된 카메라 영상이 VR 화면에 실시간으로 표시되어, 현장을 1인칭 시점으로 확인하며 조작할 수 있습니다.
 - UI 내 전원 제어·일시정지·종료 기능을 통해 VR 기기를 탈착하거나 작업을 중단할 때 트래킹 값이 튀어 모터가 급회전하는 상황을 안전하게 차단합니다.
 
-<img width="300" alt="가상공간 원격 접속 UI" src="https://github.com/user-attachments/assets/19da673d-17c0-426f-a2be-a210eb6dc83b" />
+<img width="300" alt="아바타 VR착용" src="https://github.com/user-attachments/assets/67bc8345-5c77-4c54-99f4-ca95e7cd6805" />
 
 ### 2. 실시간 상체·손가락 모션 동기화
 
@@ -49,7 +49,7 @@
 - 특정 각도 구간에서 오일러 각 변환 값이 급변하는 현상을 보정해, 모터 급발진 없이 사용자의 동작을 자연스럽게 재현합니다.
 - 양팔의 움직임뿐만 아니라 개별 손가락 제스처까지 정밀하게 동기화해, 원격지에서도 사람과 유사한 동작을 구현합니다.
 
-<img width="300" alt="실시간 상체·손가락 모션 동기화" src="https://github.com/user-attachments/assets/2a9a4188-7da8-4dfd-b6ac-5858962c5efc" />
+<img width="300" alt="아바타 로봇동작" src="https://github.com/user-attachments/assets/a3367e36-2e9a-4d8e-a556-1d0f85584c0a" />
 
 ### 3. 원격 물체 파지·상호작용
 
@@ -57,7 +57,7 @@
 - 사용자는 VR 화면의 1인칭 카메라 시점을 보며 로봇 손을 조작해 현장의 상대방과 악수하거나 물체를 잡고 건네는 작업을 수행할 수 있습니다.
 - 실시간 모션 동기화와 파지 보정을 결합해 단순 제스처를 넘어 실제 물리적 상호작용이 가능하도록 구성했습니다.
 
-<img width="300" alt="원격 물체 파지 및 상호작용" src="https://github.com/user-attachments/assets/6a23d711-7c06-48f8-95a2-3cdac8de907a" />
+<img width="300" alt="아바타 로봇악수" src="https://github.com/user-attachments/assets/baff48b1-364b-42db-af0f-acd9a3ca7fb0" />
 
 ### 4. 원격 이동 주행
 
@@ -65,8 +65,8 @@
 - 직진 주행과 제자리 회전을 원격으로 제어해, 작업 대상이나 현장 점검 구역으로 로봇을 직접 이동시킨 뒤 후속 작업을 이어갑니다.
 - 이동 제어와 상체 모션 제어를 하나의 휴머노이드 플랫폼으로 통합해 원격 현장 대응 범위를 넓혔습니다.
 
-<img width="300" alt="원격 이동 주행" src="https://github.com/user-attachments/assets/057f81e7-de3f-4030-adc4-4471b3f27f69" />
+<img width="300" alt="아바타 로봇주행" src="https://github.com/user-attachments/assets/4e7bf58a-adeb-4193-bacc-87bc705055b0" />
 
 # 시스템 아키텍처
 
-<img width="447" height="447" alt="images" src="https://github.com/user-attachments/assets/85b2baf8-fc28-404c-b014-687192dd26d1" />
+<img width="800" alt="아바타 플로우차트" src="https://github.com/user-attachments/assets/94f9cf00-f362-43bc-89d2-09a5f7b3ae8f" />
