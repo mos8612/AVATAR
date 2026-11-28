@@ -1,6 +1,6 @@
 <div align="center">
 
-[![시연 영상](https://img.youtube.com/vi/XCVWKAqvQ0w/hqdefault.jpg)](https://www.youtube.com/watch?v=XCVWKAqvQ0w)
+[![시연 영상](https://img.youtube.com/vi/Y_kxZeDOLdY/hqdefault.jpg)](https://youtu.be/Y_kxZeDOLdY)
 
 **🥽 VR로 추적한 사용자의 움직임을 휴머노이드에 실시간 동기화하는 원격 제어 시스템**
 
@@ -23,6 +23,16 @@
 - **통신 프로토콜**: ROS
 - **하드웨어**: Meta Quest 3S, Dynamixel(MX 시리즈), 1인칭 카메라, 휠 기반 이동 차체
 
+# 트러블슈팅
+
+> 각 항목의 **Detail** 버튼을 클릭하면 원인 분석과 해결 과정을 담은 상세 문서로 이동합니다.
+
+| 문제 항목 | 문제 · 해결 요약 | 상세 문서 |
+| :--- | :--- | :---: |
+| **⚙️ 오일러 각 급변으로 인한 모터 급발진 해결** | **문제** : 특정 각도 초과 시 오일러 각 변환 값이 급변해 모터 급발진 발생<br>**해결** : 급변 구간을 특정해 보정 로직을 적용, 자연스러운 원격 구동 안정화 | [![Detail](https://img.shields.io/badge/Detail-24292F?style=flat-square&logo=readthedocs&logoColor=white)](./docs/troubleshooting.md#1-오일러-각-급변으로-인한-모터-급발진-해결) |
+| **✋ 손 기구 설계와 VR 인식 값 차이 보정** | **문제** : 휴머노이드 손 기구 구조와 VR 인식 값의 차이로 물체 파지 실패<br>**해결** : 파지 시 기구 간극을 줄이는 관절 각도 보정 로직을 반영해 파지 개선 | [![Detail](https://img.shields.io/badge/Detail-24292F?style=flat-square&logo=readthedocs&logoColor=white)](./docs/troubleshooting.md#2-손-기구-설계와-vr-인식-값-차이-보정) |
+| **🥽 VR 기기 탈착 시 모터 급회전 방지** | **문제** : VR 기기 탈착 시 트래킹 값이 튀며 모터가 급회전하는 현상 반복<br>**해결** : 가상공간 UI 일시정지·종료 버튼 추가와 1인칭 카메라 연동으로 안전 확보 | [![Detail](https://img.shields.io/badge/Detail-24292F?style=flat-square&logo=readthedocs&logoColor=white)](./docs/troubleshooting.md#3-vr-기기-탈착-시-모터-급회전-방지) |
+
 # 주요 기능 소개
 
 ### 1. 가상공간 원격 접속 UI
@@ -31,7 +41,7 @@
 - 연결이 완료되면 휴머노이드 얼굴에 장착된 카메라 영상이 VR 화면에 실시간으로 표시되어, 현장을 1인칭 시점으로 확인하며 조작할 수 있습니다.
 - UI 내 전원 제어·일시정지·종료 기능을 통해 VR 기기를 탈착하거나 작업을 중단할 때 트래킹 값이 튀어 모터가 급회전하는 상황을 안전하게 차단합니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="가상공간 원격 접속 UI" src="https://github.com/user-attachments/assets/19da673d-17c0-426f-a2be-a210eb6dc83b" />
 
 ### 2. 실시간 상체·손가락 모션 동기화
 
@@ -39,15 +49,15 @@
 - 특정 각도 구간에서 오일러 각 변환 값이 급변하는 현상을 보정해, 모터 급발진 없이 사용자의 동작을 자연스럽게 재현합니다.
 - 양팔의 움직임뿐만 아니라 개별 손가락 제스처까지 정밀하게 동기화해, 원격지에서도 사람과 유사한 동작을 구현합니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="실시간 상체·손가락 모션 동기화" src="https://github.com/user-attachments/assets/2a9a4188-7da8-4dfd-b6ac-5858962c5efc" />
 
 ### 3. 원격 물체 파지·상호작용
 
 - 휴머노이드 손 기구 구조와 VR 인식 값 사이의 간극을 줄이는 관절 각도 보정 로직을 적용해 파지 정확도를 확보했습니다.
-- 사용자는 VR 화면의 1인칭 카메라 시점을 보며 로봇 손을 조작해 물체를 잡거나, 현장에 있는 상대방에게 직접 건네는 작업을 수행할 수 있습니다.
+- 사용자는 VR 화면의 1인칭 카메라 시점을 보며 로봇 손을 조작해 현장의 상대방과 악수하거나 물체를 잡고 건네는 작업을 수행할 수 있습니다.
 - 실시간 모션 동기화와 파지 보정을 결합해 단순 제스처를 넘어 실제 물리적 상호작용이 가능하도록 구성했습니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="원격 물체 파지 및 상호작용" src="https://github.com/user-attachments/assets/6a23d711-7c06-48f8-95a2-3cdac8de907a" />
 
 ### 4. 원격 이동 주행
 
@@ -55,16 +65,8 @@
 - 직진 주행과 제자리 회전을 원격으로 제어해, 작업 대상이나 현장 점검 구역으로 로봇을 직접 이동시킨 뒤 후속 작업을 이어갑니다.
 - 이동 제어와 상체 모션 제어를 하나의 휴머노이드 플랫폼으로 통합해 원격 현장 대응 범위를 넓혔습니다.
 
-<img width="220" height="305" alt="02b1ff4e3adda4a6c06698791de0a473 (1)" src="https://github.com/user-attachments/assets/9a3c1bfa-6212-42a2-9acc-0c2c5847ebad" />
+<img width="300" alt="원격 이동 주행" src="https://github.com/user-attachments/assets/057f81e7-de3f-4030-adc4-4471b3f27f69" />
 
 # 시스템 아키텍처
 
 <img width="447" height="447" alt="images" src="https://github.com/user-attachments/assets/85b2baf8-fc28-404c-b014-687192dd26d1" />
-
-# 트러블슈팅
-
-| 항목 | 핵심 내용 | 상세 문서 |
-| :--- | :--- | :---: |
-| **오일러 각 급변으로 인한 모터 급발진 해결** | 특정 각도 초과 시 변환 값 급변 구간을 특정해 보정 로직을 적용, 원격 구동 안정화 | [바로가기](./docs/troubleshooting.md#1-오일러-각-급변으로-인한-모터-급발진-해결) |
-| **손 기구 설계와 VR 인식 값 차이 보정** | 파지 동작 시 기구 간극을 줄이는 관절 각도 보정 로직을 반영해 물체 파지 개선 | [바로가기](./docs/troubleshooting.md#2-손-기구-설계와-vr-인식-값-차이-보정) |
-| **VR 기기 탈착 시 모터 급회전 방지** | 가상공간 UI 일시정지·종료 기능 추가와 1인칭 카메라 연동으로 안전한 원격 제어 확보 | [바로가기](./docs/troubleshooting.md#3-vr-기기-탈착-시-모터-급회전-방지) |
