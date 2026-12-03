@@ -1,5 +1,3 @@
-> 프로젝트의 자세한 내용이 궁금하다면? 👉 [**AVATA 소개 바로가기**](./docs/project-overview.md)
-
 <table>
   <tr>
     <td align="center" width="50%">
@@ -11,6 +9,14 @@
       <img src="https://github.com/user-attachments/assets/94f9cf00-f362-43bc-89d2-09a5f7b3ae8f" alt="아바타 플로우차트" width="100%" />
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <a href="https://youtu.be/Y_kxZeDOLdY"><b>AVATAR 시연 영상 (클릭해서 보기)</b></a>
+    </td>
+    <td align="center">
+      <b>VR 원격 제어 시스템 동작 흐름도</b>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
@@ -20,6 +26,8 @@
 </div>
 
 사용자가 Meta Quest 3S를 착용하고 가상공간 UI에서 로봇 IP에 접속하면 원격 제어가 시작됩니다. VR로 인식한 사용자의 움직임이 Unity 아바타에 적용되면, 관절의 XYZ 값을 바탕으로 계산하는 알고리즘을 통해 각 모터 각도로 변환하고 이를 ROS 통신으로 휴머노이드에 실시간 전송합니다. 사용자는 휴머노이드 얼굴의 카메라로 현장을 1인칭 시점으로 보면서 상체 동작과 이동을 원격으로 조작합니다.
+
+> 프로젝트의 자세한 내용이 궁금하다면? 👉 [**AVATA 소개 바로가기**](./docs/project-overview.md)
 
 # 구현 기술
 
